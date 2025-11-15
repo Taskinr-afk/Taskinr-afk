@@ -10,16 +10,6 @@ I’m currently developing my skills across backend engineering, data science, a
 
 ---
 
-## Experience
-
-### **Scheduling Application – Backend Developer (Jul 2025 – Aug 2025)**
-• Built and optimized backend infrastructure for an AI Timezone Scheduler  
-• Integrated Outlook and Google Calendar APIs to sync events across 3 major platforms, reducing event creation time by 40%  
-• Implemented AI-powered event parsing via the Gemini API, increasing scheduling accuracy by 35%  
-• Managed user authentication flows using Supabase  
-
----
-
 ## Current Project
 
 I’m building an application that streamlines the moving and renting process by automatically finding rental leads that match a user’s budget, collecting data from rental platforms, and helping users customize their move.  
@@ -50,8 +40,6 @@ Spring Boot, Flask (learning), Pandas, NumPy, Matplotlib
 ### **Cloud & Other Tools**
 AWS, Google Cloud, Supabase, REST APIs, Git
 
-(You can add logos using shields.io or tech icon badges)
-
 ---
 
 ## Interests & Fun Stuff
@@ -65,5 +53,7 @@ AWS, Google Cloud, Supabase, REST APIs, Git
 ## Let's Connect
 
 If you’re working on backend systems, cloud apps, or fintech tools, I’m always open to collaborating and learning from others.
+
 LinkedIn: https://www.linkedin.com/in/taskin-26-rahman/?skipRedirect=true
+
 Email:Taskinr2028@gmail.com
